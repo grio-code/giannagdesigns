@@ -1,0 +1,47 @@
+/* Design tokens. Change a value here and it updates on every page. */
+
+@font-face {
+  font-family: "Young Serif";
+  src: url("../assets/fonts/young-serif.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../assets/fonts/instrument-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  /* Color: early morning on the lake */
+  --paper: #f4f7fa;
+  --white: #ffffff;
+  --ink: #12263a;
+  --ink-soft: #4a5d70;
+  --line: #d3dde6;
+  --lake: #1d5c96;
+  --sky: #bfe0f2;
+  --dusk: #ddd3f2;
+  --sun: #fbe6ab;
+  --signal: #c92237;
+
+  /* Type */
+  --display: "Young Serif", Georgia, serif;
+  --body: "Instrument Sans", system-ui, sans-serif;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);
+  --text-2xl: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+  --text-3xl: clamp(2.5rem, 1.7rem + 3.3vw, 4.5rem);
+
+  /* Space */
+  --gap: clamp(1rem, 0.7rem + 1.2vw, 1.75rem);
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --section: clamp(4.5rem, 3rem + 6vw, 8.5rem);
+  --page: 80rem;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius-lg: 18px;
+}

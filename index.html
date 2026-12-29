@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gianna G Designs | UX/UI designer in Chicago</title>
+<meta name="description" content="Portfolio of Gianna, a UX/UI designer and front-end developer in Chicago.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/main.js" defer></script>
+<script src="js/board.js" defer></script>
+<script src="js/curve.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Gianna G Designs</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="btn" href="#contact">Get in touch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 id="hero-title">I research, design and build products people can use</h1>
+        <p class="lead">I'm Gianna, a UX/UI designer in Chicago who also writes the code.</p>
+        <div class="btn-row">
+          <a class="btn" href="work.html">See my work</a>
+          <a class="btn quiet" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="board">
+        <div class="board-bar">
+          <div class="tabs" role="tablist" aria-label="One idea, three ways">
+            <button type="button" role="tab" id="tab-sketch" aria-controls="panel-sketch" aria-selected="true">Sketch</button>
+            <button type="button" role="tab" id="tab-design" aria-controls="panel-design" aria-selected="false" tabindex="-1">Design</button>
+            <button type="button" role="tab" id="tab-code" aria-controls="panel-code" aria-selected="false" tabindex="-1">Code</button>
+          </div>
+          <div class="pen-tools" role="group" aria-label="Drawing tools">
+            <button type="button" data-tool="draw" aria-pressed="false">Draw</button>
+            <button type="button" class="swatch" data-color="#1d5c96" style="--c: #1d5c96" aria-label="Blue pen" aria-pressed="true"></button>
+            <button type="button" class="swatch" data-color="#c92237" style="--c: #c92237" aria-label="Red pen" aria-pressed="false"></button>
+            <button type="button" data-tool="undo" disabled>Undo</button>
+            <button type="button" data-tool="clear" disabled>Clear</button>
+          </div>
+        </div>
+        <div class="panel sketch" id="panel-sketch" role="tabpanel" aria-labelledby="tab-sketch">
+          <svg viewBox="0 0 640 460" role="img" aria-label="Hand-drawn wireframe of a walking route card with a map, a title, a line of text and a button">
+            <defs><filter id="wobble"><feTurbulence baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter></defs>
+            <g filter="url(#wobble)" fill="none" stroke="#12263a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M162 58h316v348H160V54"/>
+              <path d="M160 212h320M164 60l312 150M476 60L164 210"/>
+              <path d="M184 246h150M184 251h146" stroke-width="5"/>
+              <path d="M184 284h210M184 304h160"/>
+              <path d="M184 336h270v46H182v-48"/>
+              <path d="M274 360h86" stroke-width="4"/>
+            </g>
+            <g fill="#c92237" font-family="Young Serif, serif" font-size="19">
+              <text x="500" y="128">map first</text>
+              <text x="500" y="366">big tap area</text>
+              <text x="146" y="254" text-anchor="end">plain name</text>
+            </g>
+          </svg>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="panel design" id="panel-design" role="tabpanel" aria-labelledby="tab-design" hidden>
+          <article class="route">
+            <div class="route-map">
+              <svg viewBox="0 0 320 144" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <path d="M0 0h168c-18 34 22 60 4 96-8 18-2 34 6 48H0z" fill="#f4f7fa"/>
+                <path d="M0 40h172M0 88h174M52 0v144M112 0v144" stroke="#d3dde6" stroke-width="5"/>
+                <path d="M158 12c-14 30 20 58 4 88-6 14-4 22 0 32" fill="none" stroke="#1d5c96" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="158" cy="12" r="6" fill="#1d5c96"/><circle cx="162" cy="132" r="7" fill="#c92237"/>
+              </svg>
+            </div>
+            <div class="route-body">
+              <h3>Lakefront walk</h3>
+              <p class="soft">3.2 miles, mostly flat</p>
+              <button class="btn" type="button" aria-pressed="false">Save route</button>
+            </div>
+          </article>
+        </div>
+        <div class="panel code" id="panel-code" role="tabpanel" aria-labelledby="tab-code" tabindex="0" hidden>
+<pre><code><span class="t">&lt;article</span> class=<span class="s">"route"</span>&gt;
+  <span class="t">&lt;div</span> class=<span class="s">"route-map"</span>&gt;
+    <span class="t">&lt;svg</span>&gt;…<span class="t">&lt;/svg</span>&gt;
+  <span class="t">&lt;/div</span>&gt;
+  <span class="t">&lt;div</span> class=<span class="s">"route-body"</span>&gt;
+    <span class="t">&lt;h3</span>&gt;Lakefront walk<span class="t">&lt;/h3</span>&gt;
+    <span class="t">&lt;p</span>&gt;3.2 miles, mostly flat<span class="t">&lt;/p</span>&gt;
+    <span class="t">&lt;button</span> class=<span class="s">"btn"</span>&gt;Save route<span class="t">&lt;/button</span>&gt;
+  <span class="t">&lt;/div</span>&gt;
+<span class="t">&lt;/article</span>&gt;
+
+<span class="t">&lt;style</span>&gt;
+  .route {
+    width: min(20rem, 100%);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+<span class="t">&lt;/style</span>&gt;</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services section" id="services" aria-labelledby="services-title">
+    <div class="wrap services-head">
+      <h2 id="services-title">What I do</h2>
+      <p class="lead">Every project starts with research. These are the parts that follow from it.</p>
+    </div>
+    <div class="curve" role="group" aria-label="Services carousel">
+      <ul class="curve-track">
+        <li class="service">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 6h17v12H11l-5 4v-4H4z"/><path d="M25 12h3v11h-3v4l-5-4h-6"/></svg>
+          <h3>User research</h3>
+          <p>Interviews, surveys and usability tests that show where people get stuck.</p>
+        </li>
+        <li class="service">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h24v18H4zM4 11h24M12 11v12"/><path d="M11 28h10"/></svg>
+          <h3>UX and UI design</h3>
+          <p>Flows, wireframes and finished screens, checked with users along the way.</p>
+        </li>
+        <li class="service">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="9.5" cy="9.5" r="5.5"/><path d="M18 4h10v11H18zM4 18h11v10H4zM23 17.500l6 10.500H17z"/></svg>
+          <h3>Design systems</h3>
+          <p>Components and tokens that keep a product consistent as it grows.</p>
+        </li>
+        <li class="service">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 4h14v24H5zM10 24h4"/><path d="M23 10l5 6-5 6"/></svg>
+          <h3>Prototyping</h3>
+          <p>Clickable versions to test an idea before anyone builds it.</p>
+        </li>
+        <li class="service">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 9l-7 7 7 7M21 9l7 7-7 7M18 5l-4 22"/></svg>
+          <h3>Front-end development</h3>
+          <p>Responsive HTML, CSS and JavaScript that match the design.</p>
+        </li>
+        <li class="service">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l3.800 8.500 9.200.9-7 6.100 2.100 9L16 22.700 7.900 27.500l2.100-9-7-6.100 9.200-.9z"/></svg>
+          <h3>Brand identity</h3>
+          <p>Logos, type and color that hold together everywhere they appear.</p>
+        </li>
+      </ul>
+      <div class="curve-controls">
+        <button type="button" data-curve="prev" aria-label="Previous service"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" data-curve="play">Pause</button>
+        <button type="button" data-curve="next" aria-label="Next service"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="work-title" style="padding-top: 0">
+    <div class="wrap">
+      <div class="section-head"><h2 id="work-title">Selected work</h2></div>
+      <div class="stack">
+        <article class="project" style="--i: 0">
+          <div class="project-copy">
+            <h3><a href="case-studies/project-one.html">Project one</a></h3>
+            <p class="soft">Placeholder: one or two sentences on who this was for, what was wrong, and what changed.</p>
+            <ul class="facts-inline"><li>Mobile app</li><li>Your role</li><li>Timeline</li></ul>
+            <a class="btn quiet" href="case-studies/project-one.html">Read case study<span class="visually-hidden">: Project one</span></a>
+          </div>
+          <div class="media" style="--tint: var(--sky)">Project cover, 1600 × 1100</div>
+        </article>
+        <article class="project" style="--i: 1">
+          <div class="project-copy">
+            <h3><a href="case-studies/project-two.html">Project two</a></h3>
+            <p class="soft">Placeholder: one or two sentences on who this was for, what was wrong, and what changed.</p>
+            <ul class="facts-inline"><li>Brand identity</li><li>Your role</li><li>Timeline</li></ul>
+            <a class="btn quiet" href="case-studies/project-two.html">Read case study<span class="visually-hidden">: Project two</span></a>
+          </div>
+          <div class="media" style="--tint: var(--sun)">Project cover, 1600 × 1100</div>
+        </article>
+        <article class="project" style="--i: 2">
+          <div class="project-copy">
+            <h3><a href="case-studies/project-three.html">Project three</a></h3>
+            <p class="soft">Placeholder: one or two sentences on who this was for, what was wrong, and what changed.</p>
+            <ul class="facts-inline"><li>Website</li><li>Your role</li><li>Timeline</li></ul>
+            <a class="btn quiet" href="case-studies/project-three.html">Read case study<span class="visually-hidden">: Project three</span></a>
+          </div>
+          <div class="media" style="--tint: var(--dusk)">Project cover, 1600 × 1100</div>
+        </article>
+      </div>
+      <a class="btn more" href="work.html">See all projects</a>
+    </div>
+  </section>
+
+  <section class="band section" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="skills-title">Comfortable from first interview to final commit</h2>
+      </div>
+      <div class="skills">
+        <div><h3>Research</h3><ul><li>User interviews</li><li>Usability testing</li><li>Surveys</li><li>Accessibility review</li></ul></div>
+        <div><h3>Design</h3><ul><li>Figma</li><li>Adobe Creative Suite</li><li>ShapesXR</li><li>Canva</li></ul></div>
+        <div><h3>Build</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git and GitHub</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="glance-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="glance-title">How I work</h2></div>
+      <div class="glance">
+        <div class="tile photo"><div class="media" style="--tint: var(--dusk)">Photo of you, 1200 × 1400</div></div>
+        <div class="tile belief"><p>Good design starts with research, and stays honest by testing.</p></div>
+        <div class="tile city"><h3>Chicago time</h3><p class="clock">Central Time</p></div>
+        <div class="tile process"><h3>My process</h3><ol><li><strong>Discover</strong><span>Learn from users</span></li><li><strong>Define</strong><span>Name the problem</span></li><li><strong>Design</strong><span>Sketch and refine</span></li><li><strong>Test</strong><span>Watch people use it</span></li><li><strong>Build</strong><span>Ship and learn</span></li></ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="quotes-title" style="padding-top: 0">
+    <div class="wrap">
+      <div class="section-head"><h2 id="quotes-title">What people say</h2></div>
+      <div class="quotes">
+        <figure>
+          <blockquote><p>Placeholder: a real quote from someone you worked with.</p></blockquote>
+          <figcaption><strong>Name</strong>Role, company</figcaption>
+        </figure>
+        <figure>
+          <blockquote><p>Placeholder: a real quote from someone you worked with.</p></blockquote>
+          <figcaption><strong>Name</strong>Role, company</figcaption>
+        </figure>
+        <figure>
+          <blockquote><p>Placeholder: a real quote from someone you worked with.</p></blockquote>
+          <figcaption><strong>Name</strong>Role, company</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq section" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Questions</h2>
+      <div>
+        <details><summary>What kind of projects do you take on?</summary><p>Placeholder answer.</p></details>
+        <details><summary>Can you design and build the site?</summary><p>Placeholder answer.</p></details>
+        <details><summary>How does a project start?</summary><p>Placeholder answer.</p></details>
+        <details><summary>Are you open to full-time roles?</summary><p>Placeholder answer.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-copy">
+        <h2 id="contact-title">Tell me what you're working on</h2>
+        <p>Placeholder: say what kind of work you're looking for and how soon you usually reply.</p>
+        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+      </div>
+      <form class="form" data-email="hello@example.com" data-endpoint="">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+          <span class="error" id="name-error"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+          <span class="error" id="email-error"></span>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+          <span class="error" id="message-error"></span>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Designed and built by Gianna in Chicago.</p>
+    <ul>
+      <!-- Add your real profile links here -->
+      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+      <li><a href="https://github.com/grio-code">GitHub</a></li>
+      <!-- Add assets/resume.pdf, then uncomment: <li><a href="assets/resume.pdf">Resume (PDF)</a></li> -->
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
