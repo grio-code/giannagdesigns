@@ -1,3 +1,5 @@
+/* ©Gianna G. Designs 2026 */
+
 /* About page: name tags, journey timeline, hobbies belt. */
 (() => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

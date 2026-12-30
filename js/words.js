@@ -1,3 +1,5 @@
+/* ©Gianna G. Designs 2026 */
+
 /* Home page headline: the word in the tile changes. */
 (() => {
   /* Edit these. If you change the words, update the hidden sentence in

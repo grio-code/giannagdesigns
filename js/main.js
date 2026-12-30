@@ -1,3 +1,5 @@
+/* ©Gianna G. Designs 2026 */
+
 /* Runs on every page. Each block checks that its elements exist first. */
 (() => {
   const $ = (s, el = document) => el.querySelector(s);

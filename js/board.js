@@ -1,3 +1,5 @@
+/* ©Gianna G. Designs 2026 */
+
 /* Home page board: Sketch, Design and Code tabs, plus the drawing layer. */
 (() => {
   const board = document.querySelector('.board');

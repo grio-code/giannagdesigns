@@ -1,3 +1,5 @@
+/* ©Gianna G. Designs 2026 */
+
 /* Services carousel: cards sit on the inside of a cylinder and you look out
    from near its center, so cards grow toward the edges of the screen. */
 (() => {
