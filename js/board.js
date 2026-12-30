@@ -27,13 +27,73 @@
     });
   });
 
-  /* Save button in the design view */
-  const save = board.querySelector('.route .btn');
-  save.addEventListener('click', () => {
-    const saved = save.getAttribute('aria-pressed') !== 'true';
-    save.setAttribute('aria-pressed', saved);
-    save.textContent = saved ? 'Route saved' : 'Save route';
+  /* HomeHub navigation demo in the design view */
+  const JOBS = [
+    { name: 'Kitchen remodel', place: '418 Birch Lane', stage: 'open', done: 13 },
+    { name: 'Second floor addition', place: '419 Birch Lane', stage: 'open', done: 42 },
+    { name: 'Lakeview new build', place: '27 Shore Drive', stage: 'warranty', done: 100 },
+    { name: 'Garage conversion', place: '6 Alder Court', stage: 'closed', done: 100 },
+  ];
+  const TEMPLATES = [
+    { name: 'Final walkthrough', place: '18 rooms' },
+    { name: 'Punch list', place: 'Blank list' },
+  ];
+  const hub = board.querySelector('.hub');
+  const list = hub.querySelector('.hub-list');
+  const search = hub.querySelector('.hub-search');
+  const stages = hub.querySelector('.hub-stages');
+  let view = 'jobs';
+  let stage = 'open';
+
+  const drawHub = () => {
+    const term = search.value.trim().toLowerCase();
+    const source = view === 'jobs' ? JOBS.filter((j) => j.stage === stage) : TEMPLATES;
+    const found = source.filter((j) => `${j.name} ${j.place}`.toLowerCase().includes(term));
+    list.replaceChildren(...found.map((job) => {
+      const li = document.createElement('li');
+      const name = document.createElement('b');
+      const place = document.createElement('span');
+      name.textContent = job.name;
+      place.textContent = job.place;
+      li.append(name, place);
+      if (view === 'jobs') {
+        const ruler = document.createElement('div');
+        ruler.className = 'ruler';
+        ruler.style.setProperty('--done', `${job.done}%`);
+        ruler.setAttribute('role', 'img');
+        ruler.setAttribute('aria-label', `${job.done}% done`);
+        li.append(ruler);
+      }
+      return li;
+    }));
+    if (!found.length) {
+      const li = document.createElement('li');
+      li.textContent = term ? 'Nothing matches that search.' : 'No jobs at this stage.';
+      list.append(li);
+    }
+    stages.hidden = view !== 'jobs';
+    stages.querySelectorAll('button').forEach((b) => {
+      b.setAttribute('aria-pressed', b.dataset.stage === stage);
+      b.querySelector('i').textContent = JOBS.filter((j) => j.stage === b.dataset.stage).length;
+    });
+    hub.querySelectorAll('[data-view]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.view === view));
+  };
+  hub.addEventListener('click', (e) => {
+    const button = e.target.closest('button');
+    if (!button) return;
+    if (button.dataset.view) view = button.dataset.view;
+    if (button.dataset.stage) stage = button.dataset.stage;
+    if (button.matches('.hub-add')) {
+      if (JOBS.length < 9) JOBS.unshift({ name: 'New job', place: 'Add an address', stage: 'open', done: 0 });
+      view = 'jobs';
+      stage = 'open';
+      search.value = '';
+      list.scrollTop = 0;
+    }
+    drawHub();
   });
+  search.addEventListener('input', drawHub);
+  drawHub();
 
   /* Drawing. Points are stored from 0 to 1 so strokes survive a resize. */
   const canvas = board.querySelector('canvas');

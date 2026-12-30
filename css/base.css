@@ -57,7 +57,7 @@ p { max-width: 65ch; text-wrap: pretty; }
 :root {
   /* Top of the side menu. It centers the home page board on the screen, and the
      headline and menu start at the same height. To move all three, change this. */
-  --board: clamp(22rem, 44vw, 29rem);
+  --board: 29rem;
   --nav-top: max(2rem, calc((100vh - 4rem - var(--board)) / 2));
   --rail: 7.75rem; /* room the side menu needs on the left */
   --left: max(var(--gutter), calc(var(--rail) - max(0px, (100vw - var(--page) - var(--gutter) * 2) / 2)));
