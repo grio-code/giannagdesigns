@@ -269,7 +269,9 @@
 .belt ul { display: flex; flex-wrap: wrap; justify-content: center; }
 .belt li { display: grid; justify-items: center; gap: 1rem; flex: none; padding-inline: 1.1rem; font-weight: 600; }
 .hobby { display: grid; place-items: center; width: clamp(8rem, 13vw, 10.5rem); aspect-ratio: 1; border-radius: 50%; background: var(--white); }
-.hobby svg { width: 56%; }
+.hobby { position: relative; overflow: hidden; }
+.hobby b { font: 400 1.5rem/1 var(--display); }
+.hobby img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 25%; background: var(--white); object-fit: contain; }
 .belt.moving { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
 .moving .belt-track { display: flex; width: max-content; animation: belt 36s linear infinite; }
 .moving ul { flex-wrap: nowrap; }
