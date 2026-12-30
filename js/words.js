@@ -5,10 +5,10 @@
   /* Edit these. If you change the words, update the hidden sentence in
      index.html too, because screen readers use that one. */
   const WORDS = [
-    { text: 'research', color: 'var(--sun)' },
-    { text: 'design', color: '#f7b8c4' },
-    { text: 'test', color: 'var(--sky)' },
-    { text: 'build', color: '#b9e3b4' },
+    { text: 'research', color: '#fde08a' },
+    { text: 'design', color: '#d6cdf5' },
+    { text: 'test', color: 'var(--mist)' },
+    { text: 'build', color: '#cfe4c5' },
   ];
   const EVERY = 1000; // milliseconds per word
 

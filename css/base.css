@@ -61,7 +61,7 @@ p {
   text-wrap: pretty; 
 }
 :focus-visible { 
-  outline: 3px solid var(--lake); 
+  outline: 3px solid var(--accent); 
   outline-offset: 3px; 
   border-radius: 4px; 
 }
@@ -125,8 +125,8 @@ p {
   transition: background-color 0.15s, border-color 0.15s;
 }
 .btn:hover { 
-  background: var(--lake); 
-  border-color: var(--lake); 
+  background: var(--accent); 
+  border-color: var(--accent); 
 }
 .btn.quiet { 
   background: transparent; 
@@ -151,7 +151,7 @@ p {
   aspect-ratio: var(--ratio, 4 / 3); 
   padding: 1rem;
   border-radius: var(--radius-sm); 
-  background: var(--tint, var(--sky));
+  background: var(--tint, var(--mist));
   color: var(--ink); 
   font-size: var(--text-sm); 
   text-align: center;
@@ -191,7 +191,7 @@ p {
   padding: 0.55rem; 
   border-radius: 2.4rem; 
   background: var(--white); 
-  box-shadow: 0 6px 24px rgb(18 38 58 / 0.16); 
+  box-shadow: 0 6px 24px rgb(27 26 24 / 0.16); 
   pointer-events: auto; 
 }
 .site-nav ul { 
@@ -216,7 +216,7 @@ p {
   background: var(--paper); 
 }
 .site-nav li a[aria-current] { 
-  background: var(--sky); 
+  background: var(--peach); 
 }
 .site-nav li .nav-contact { 
   height: 4.25rem; 
@@ -225,7 +225,7 @@ p {
   color: var(--white); 
 }
 .site-nav li .nav-contact:hover { 
-  background: var(--lake); 
+  background: var(--accent); 
 }
 .site-nav svg { 
   width: 1.4rem; 
@@ -244,7 +244,7 @@ p {
   height: 3.5rem; 
   overflow: hidden; 
   border-radius: 50%; 
-  background: var(--sun); 
+  background: var(--peach); 
   font: 400 1.125rem/1 var(--display); 
   text-decoration: none; 
 }
@@ -284,7 +284,7 @@ p {
 
 /* Contact and footer */
 .contact { 
-  background: var(--sky); 
+  background: var(--sand); 
 }
 .contact .wrap { 
   display: grid; 
@@ -350,7 +350,7 @@ p {
   padding-block: 0.6rem; 
 }
 .site-footer :focus-visible, .band :focus-visible { 
-  outline-color: var(--sun); 
+  outline-color: var(--peach); 
 }
 @media (min-width: 56rem) { 
   .contact .wrap { 

@@ -15,17 +15,18 @@
 }
 
 :root {
-  /* Color: early morning on the lake */
-  --paper: #f4f7fa;
-  --white: #ffffff;
-  --ink: #12263a;
-  --ink-soft: #4a5d70;
-  --line: #d3dde6;
-  --lake: #1d5c96;
-  --sky: #bfe0f2;
-  --dusk: #ddd3f2;
-  --sun: #fbe6ab;
-  --signal: #c92237;
+  /* Color: cream paper, off-black ink and soft tints */
+  --paper: #faf8f3;
+  --white: #fffefc;
+  --ink: #1b1a18;
+  --ink-soft: #5c5750;
+  --line: #e6dfd3;
+  --sand: #f2ebdf;
+  --peach: #f8d2b6;
+  --blush: #f5e0e9;
+  --mist: #d2dff6;
+  --butter: #fbf0d0;
+  --accent: #b4531f; /* the one strong color: links, markers, hover */
 
   /* Type */
   --display: "Young Serif", Georgia, serif;
