@@ -18,9 +18,11 @@ Open `index.html` in a browser, or use the Live Server extension in VS Code.
 | `css/tokens.css` | Colors, type sizes, spacing, corner radius |
 | `css/base.css` | Header, footer, buttons, contact form |
 | `css/pages.css` | Sections for individual pages |
-| `js/main.js` | Menu, filters, form, case study slider |
+| `js/main.js` | Filters, form, case study slider |
 | `js/board.js` | Sketch / Design / Code board on the home page |
 | `js/curve.js` | Curved services carousel on the home page |
+| `js/words.js` | The changing word in the home page headline |
+| `js/about.js` | Timeline, name tags and hobbies on the About page |
 
 ## Add an image
 

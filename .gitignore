@@ -1,0 +1,5 @@
+.DS_Store
+assets/images/img-nascar/
+assets/images/img-vitality/
+assets/images/img-aboutMe/*
+!assets/images/img-aboutMe/GGD5.jpg

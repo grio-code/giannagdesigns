@@ -3,22 +3,6 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
-  /* Mobile menu */
-  const menuBtn = $('.menu-btn');
-  const nav = $('.site-nav');
-  const setMenu = (open) => {
-    nav.classList.toggle('open', open);
-    menuBtn.setAttribute('aria-expanded', open);
-    menuBtn.textContent = open ? 'Close' : 'Menu';
-  };
-  if (menuBtn) {
-    menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
-    nav.addEventListener('click', (e) => e.target.closest('a') && setMenu(false));
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
-    });
-  }
-
   /* Chicago clock */
   const clock = $('.clock');
   if (clock) {
@@ -67,7 +51,7 @@
   const form = $('.form');
   if (form) {
     const status = $('.form-status', form);
-    const messages = { name: 'Enter your name.', email: 'Enter an email like name@example.com.', message: 'Write a short message.' };
+    const messages = { name: 'Enter your name.', email: 'Enter an email like name@example.com.', subject: 'Enter a subject.', message: 'Write a short message.' };
     form.noValidate = true;
     const check = (input) => {
       const ok = input.value.trim() !== '' && input.checkValidity();
@@ -83,7 +67,7 @@
       if (bad.length) { bad[0].focus(); return; }
       const data = new FormData(form);
       if (!form.dataset.endpoint) {
-        const subject = encodeURIComponent(`Project inquiry from ${data.get('name')}`);
+        const subject = encodeURIComponent(data.get('subject') || `Project inquiry from ${data.get('name')}`);
         const body = encodeURIComponent(`${data.get('message')}\n\n${data.get('name')}\n${data.get('email')}`);
         location.href = `mailto:${form.dataset.email}?subject=${subject}&body=${body}`;
         status.textContent = `Your email app should open with the message filled in. If it doesn't, write to ${form.dataset.email}.`;
