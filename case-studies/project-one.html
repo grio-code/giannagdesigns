@@ -88,32 +88,38 @@
     </ul>
   </section>
   <figure class="wrap case-wide">
-    <div class="media" style="--ratio: 16 / 10; --tint: var(--peach)"><img src="../assets/images/img-homehub/hh-userPersona.png" alt="Research image"></div>
+    <div class="media" style="--ratio: 16 / 9; --tint: var(--peach)"><img src="../assets/images/web/homehub-persona.webp" alt="User persona for Mike Russo, a home builder, with his bio, core needs and frustrations"></div>
   </figure>
   <section class="col" id="ideation">
     <h2>Ideation</h2>
-    <p>Placeholder: how you came up with ideas.</p>
-    <p>Placeholder: the direction you chose, and why.</p>
+    <p>The builder's checklist was my first prototype. I looked at what happened before and after each item on it: who gets the task, who confirms it's finished, and who is waiting to hear about it. Those questions led to assigned tasks with a signature, daily logs, a shared calendar and a client page.</p>
+    <p>I explored two ways to organize it all. The first gave each feature its own page, with separate places for projects, lists and daily logs. The second put the job at the center and kept everything about a house together.</p>
+    <p>I built the first version around features. After reviewing it with my co-founders, I moved to the second. Builders think in houses, so they could open a job and find everything there. It also gave each new feature a clear home instead of another menu item.</p>
   </section>
   <figure class="wrap case-wide">
-    <div class="media" style="--ratio: 16 / 9; --tint: var(--butter)">Sketches or planning board, 2000 × 1125</div>
-    <figcaption>Placeholder caption</figcaption>
+    <div class="media" style="--ratio: 3 / 2; --tint: var(--butter)"><img src="../assets/images/web/homehub-ideation.webp" alt="Hand-drawn HomeHub screens with pink sticky notes, laid out on a table"></div>
+    <!-- <figcaption>Placeholder caption</figcaption> -->
   </figure>
   <section class="col" id="user-flow">
     <h2>User flow</h2>
-    <p>Placeholder: the path a user takes, and what you simplified.</p>
+    <p>The builder sets up his business once. After that, every house is a job, and the job holds everything: the schedule, punch lists, daily logs and files. I mapped the flow around that shared record, because the builder, the crew and the homeowner all need it for different reasons.</p>
+    <p>The biggest simplification was having people enter something once and letting it reach everyone who needs it. A photo added to a daily log also shows up in the job's files. A signature checks off the task and records who finished it.</p>
     <ol>
-      <li>First step</li>
-      <li>Second step</li>
-      <li>Third step</li>
+      <li><strong>Set up:</strong> The builder signs up, confirms his email, names his business and invites his team, or skips that for now.</li>
+      <li><strong>Start a job:</strong> He adds the house and client details, then invites the crew and the homeowner.</li>
+      <li><strong>Plan the work:</strong> Phases and dates go on a calendar that everyone on the job can see.</li>
+      <li><strong>Assign and sign:</strong> Punch list tasks go to subcontractors, who sign to check them off.</li>
+      <li><strong>Record each day:</strong> The team adds daily logs and photos, and the homeowner is notified of what happened on site.</li>
+      <li><strong>Keep it together:</strong> Documents and site photos stay in the job's files, and the client page shows the homeowner how the job is going.</li>
+      <li><strong>Close it out:</strong> When every task is signed, the job moves to warranty, then closes with its full record.</li>
     </ol>
   </section>
   <figure class="wrap case-wide">
-    <div class="media" style="--ratio: 20 / 9; --tint: var(--mist)">Flow diagram, 2000 × 900</div>
-    <figcaption>Placeholder caption</figcaption>
+    <div class="media" style="--ratio: 16 / 9; --tint: var(--mist)"><img src="../assets/images/web/homehub-user-flow.webp" alt="Flowchart of a HomeHub job moving between the builder, subcontractor and homeowner, from sign-up to a closed job"></div>
+    <figcaption>One job, from sign-up to closed, across the builder, subcontractor and homeowner</figcaption>
   </figure>
   <p class="wrap phase"><span>Design and testing</span></p>
-  <section class="col" id="wireframes">
+  <!-- <section class="col" id="wireframes">
     <h2>Wireframing</h2>
     <p class="callout">Placeholder: the one thing the wireframes proved.</p>
   </section>
@@ -122,16 +128,21 @@
     <div class="media" style="--ratio: auto; --tint: var(--blush)">Wireframe 2, 1400 × 900</div>
     <div class="media" style="--ratio: auto; --tint: var(--mist)">Wireframe 3, 1400 × 900</div>
     <div class="media" style="--ratio: auto; --tint: var(--sand)">Wireframe 4, 1400 × 900</div>
-  </div>
+  </div> -->
   <section class="col" id="visual-design">
     <h2>Visual design</h2>
-    <p>Placeholder: colors, type and components, and why they suit the product.</p>
+    <p>I wanted HomeHub to feel like it belongs on a job site, not in an office. The look borrows from things builders already know: blueprints, hard hats and tape measures.</p>
+    <ul>
+      <li><strong>Color:</strong> A near-black background with a faint blueprint grid keeps the focus on the job. Safety amber marks what to press and how far along a house is, so it always means something. Blue and orange glows add warmth without competing with it.</li>
+      <li><strong>Type:</strong> Headings use Barlow Condensed, which has the sturdy look of road signs and fits long street names in a small space. Everything else is IBM Plex Sans, which stays clear at small sizes on a phone.</li>
+      <li><strong>Components:</strong> The progress bar is marked like a tape measure, so a builder can read it at a glance. Jobs, stages and search stay together in one side panel, and every page uses the same cards and buttons.</li>
+    </ul>
   </section>
   <figure class="wrap case-wide">
-    <div class="media" style="--ratio: 16 / 9; --tint: var(--blush)">Style guide or components, 2000 × 1125</div>
-    <figcaption>Placeholder caption</figcaption>
+    <div class="media" style="--ratio: 16 / 9; --tint: var(--blush)"><img src="../assets/images/web/homehub-style-guide.webp" alt="HomeHub style guide showing its color palette on a color wheel, Barlow Condensed and IBM Plex Sans type, reused components and the tape measure progress bar"></div>
+    <figcaption>HomeHub's colors, type and reused components</figcaption>
   </figure>
-  <section class="col" id="testing">
+  <!-- <section class="col" id="testing">
     <h2>Prototyping and testing</h2>
     <p>Placeholder: how you tested, and with whom.</p>
     <dl class="case-stats">
@@ -143,56 +154,58 @@
   <section class="col" id="iterations">
     <h2>Iterations</h2>
     <div class="changes">
-      <p><strong>Change 1:</strong> Placeholder: what you changed, and what happened.</p>
-      <p><strong>Change 2:</strong> Placeholder: what you changed, and what happened.</p>
+      <p><strong>Change 1:</strong> Feature-based dashboard</p>
+      <p><strong>Change 2:</strong> Project-based dashboard</p>
     </div>
-  </section>
-  <div class="wrap case-wide">
+  </section> -->
+  <!-- <div class="wrap case-wide">
     <div class="compare" style="--at: 50%"><div class="media">After, 2000 × 1250</div><div class="media before">Before, 2000 × 1250</div></div><input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare before and after">
-  </div>
+  </div> -->
   <p class="wrap phase"><span>Final design</span></p>
   <section class="col" id="final-design">
     <h2>Final design</h2>
-    <p>Placeholder: the finished work and the decisions behind it.</p>
+    <p>The final design puts the job first. A builder opens a house and finds its lists, logs, dates and files together, on a phone at the site or a computer in the office.</p>
     <ul>
-      <li>Key feature one</li>
-      <li>Key feature two</li>
-      <li>Key feature three</li>
+      <li><strong>Project-based dashboard:</strong> Jobs are sorted into Open, Warranty and Closed, and the main screen says in plain words what's still open.</li>
+      <li><strong>Signed punch lists:</strong> Each task is assigned to someone and needs a signature to check off, so it's clear who finished the work.</li>
+      <li><strong>Daily logs and client page:</strong> The team records each day with notes and photos, and homeowners can follow progress without calling the builder.</li>
     </ul>
+    <p>HomeHub is still ongoing. The design will go through many more iterations and software updates as builders use it and the product grows.</p>
   </section>
   <div class="wrap final-grid">
-    <div class="media" style="--ratio: 1; --tint: var(--peach)">Final screen, 1200 × 1200</div>
+    <div class="media" style="--ratio: 1; --tint: var(--peach)"><img src="../assets/images/web/homehub-final-1.webp" alt="Final screen"></div>
     <div class="media" style="--ratio: 1; --tint: var(--mist)">Final screen, 1200 × 1200</div>
     <div class="media" style="--ratio: 16 / 9; --tint: var(--blush)">Full view, 2400 × 1350</div>
   </div>
   <section class="col" id="impact">
     <h2>Impact</h2>
     <dl class="case-stats">
-      <div><dt>Placeholder measure</dt><dd>00</dd></div>
-      <div><dt>Placeholder measure</dt><dd>00</dd></div>
-      <div><dt>Placeholder measure</dt><dd>00</dd></div>
+      <div><dt>Projects in the live app by mid-November 2026</dt><dd>15+</dd></div>
+      <div><dt>SSL Labs grade for a secure connection</dt><dd>A+</dd></div>
+      <div><dt>Latest release, six weeks after 1.0</dt><dd>1.5</dd></div>
     </dl>
-    <p>Placeholder: what changed after launch.</p>
+    <!-- <p>HomeHub started as a checklist for one builder. It's now a live product that holds a job's lists, daily logs and files in one place, with a client page for the homeowner.</p> -->
+    <p>Since launch, I've kept improving it. Anyone on the team can now add a daily log, photos from those logs also appear in the job's files, and joining from an invite takes fewer steps.</p>
     <figure class="case-quote">
-      <blockquote><p>Placeholder: a real quote from someone who used it.</p></blockquote>
-      <figcaption>Name, role</figcaption>
+      <blockquote><p>This is way better than what we have been using, especially to keep track of what my trades are doing.</p></blockquote>
+      <figcaption>Anthony, Construction Entrepreneur</figcaption>
     </figure>
   </section>
   <div class="col takeaways">
     <section aria-labelledby="lessons-title">
       <h2 id="lessons-title">Lessons learned</h2>
       <ul>
-        <li>Lesson one</li>
-        <li>Lesson two</li>
-        <li>Lesson three</li>
+        <li><strong>Design around the job.</strong> The dashboard made more sense once it was organized by house instead of by feature.</li>
+        <li><strong>Test on real phones.</strong> After launch I had to fix the date field on iPhones and slow-loading daily logs.</li>
+        <li><strong>Trust is part of the design.</strong> Builders rely on these records, so backups and permissions matter as much as the screens.</li>
       </ul>
     </section>
     <section aria-labelledby="steps-title">
       <h2 id="steps-title">Next steps</h2>
       <ul>
-        <li>Next step one</li>
-        <li>Next step two</li>
-        <li>Next step three</li>
+        <li><strong>Messaging:</strong> Let builders, trades and homeowners talk inside the job, so decisions don't get lost in text threads.</li>
+        <li><strong>Interior design selections:</strong> Give homeowners one place to choose finishes like tile, paint and fixtures, and builders a clear record of each choice.</li>
+        <li><strong>Notifications:</strong> Alert people when a task is assigned, a date moves or something needs their signature.</li>
       </ul>
     </section>
   </div>
@@ -203,11 +216,11 @@
       <div class="work-grid">
         <article class="work-item">
           <div class="media" style="--ratio: 4 / 3; --tint: var(--peach)">Project cover, 1600 × 1200</div>
-          <h3><a href="project-two.html">Project two</a></h3>
+          <h3><a href="project-two.html">Hardcore Italians</a></h3>
         </article>
         <article class="work-item">
           <div class="media" style="--ratio: 4 / 3; --tint: var(--mist)">Project cover, 1600 × 1200</div>
-          <h3><a href="project-three.html">Project three</a></h3>
+          <h3><a href="project-three.html">Dimperio & Son Construction LLC</a></h3>
         </article>
       </div>
     </div>
@@ -253,7 +266,7 @@
     <p>Designed and built by Gianna in Chicago.</p>
     <ul>
       <!-- Add your real profile links here -->
-      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+      <li><a href="https://www.linkedin.com/in/giannagdimperio06/">LinkedIn</a></li>
       <li><a href="https://github.com/grio-code">GitHub</a></li>
       <!-- Add assets/resume.pdf, then uncomment: <li><a href="../assets/resume.pdf">Resume (PDF)</a></li> -->
     </ul>
